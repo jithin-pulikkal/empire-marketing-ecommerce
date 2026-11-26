@@ -1,0 +1,17 @@
+**/node_modules/
+**/.env
+**/.env.*
+
+**/build/
+
+
+.backups/
+.preview/
+.dist/
+
+server-shared/.sessions/
+**/media-files/
+!**/.env.example
+
+*.md
+*.rar

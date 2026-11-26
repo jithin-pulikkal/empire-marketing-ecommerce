@@ -1,0 +1,2 @@
+// Run with a temporary ADMIN_NEW_PASSWORD environment variable; output is a salted hash, not the password.
+const crypto=require('crypto');const password=process.env.ADMIN_NEW_PASSWORD;if(!password||password.length<12||password==='123456')throw Error('Set ADMIN_NEW_PASSWORD to a unique password of at least 12 characters.');const salt=crypto.randomBytes(16).toString('hex');console.log(salt+':'+crypto.scryptSync(password,salt,64).toString('hex'));

@@ -1,0 +1,1 @@
+Event API is running at \\.\pipe\63cefc5a-3363-4460-a964-7c3788c9a754

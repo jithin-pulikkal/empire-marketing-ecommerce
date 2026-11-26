@@ -1,0 +1,68 @@
+<configuration>
+  <system.webServer>
+    <handlers>
+      <add name="mytest" path="server.js" verb="*" modules="iisnode" />
+    </handlers>
+
+    <rewrite>
+      <rules>
+        <rule name="nodejs">
+          <match url="(.*)" />
+          <conditions>
+            <add input="{REQUEST_FILENAME}" matchType="IsFile" negate="true" />
+          </conditions>
+          <action type="Rewrite" url="/server.js" />
+        </rule>
+      </rules>
+    </rewrite>
+
+    <security>
+      <requestFiltering>
+        <hiddenSegments>
+          <add segment="node_modules" />
+          <add segment="iisnode" />
+        </hiddenSegments>
+      </requestFiltering>
+    </security>
+
+    
+    <directoryBrowse enabled="true" />
+        <iisnode nodeProcessCommandLine="C:\Program Files\nodejs\node.exe" />
+
+    <modules>
+      <remove name="iisnode" />
+      <add name="iisnode" />
+    </modules>
+
+    <httpProtocol>
+      <customHeaders>
+        <add name="Access-Control-Allow-Origin" value="*" />
+        <add name="Access-Control-Allow-Methods" value="GET, OPTIONS, DELETE" />
+        <add name="Access-Control-Allow-Credentials" value="true" />
+      </customHeaders>
+    </httpProtocol>
+        <defaultDocument>
+            <files>
+                <add value="server.js" />
+            </files>
+        </defaultDocument>
+
+
+  </system.webServer>
+</configuration>
+
+
+<httpProtocol>
+      <customHeaders>
+        <add name="Access-Control-Allow-Methods" value="GET, OPTIONS, DELETE, POST, PUT, UPDATE" />
+        <add name="Access-Control-Allow-Credentials" value="true" />
+        <add name="Access-Control-Allow-Headers" value="Content-Type" />
+        <add name="Cross-Origin-Opener-Policy" value="same-origin-allow-popups" />
+
+        <!-- Prevent caching -->
+        <add name="Cache-Control" value="no-store, no-cache, must-revalidate, proxy-revalidate" />
+        <add name="Pragma" value="no-cache" />
+        <add name="Expires" value="-1" />
+        <add name="Surrogate-Control" value="no-store" />
+      </customHeaders>
+    </httpProtocol>

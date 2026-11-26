@@ -1,0 +1,1 @@
+{"success":false,"message":"API hosting is not configured. This static deployment requires backend and media reverse proxies."}

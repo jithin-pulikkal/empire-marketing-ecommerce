@@ -1,0 +1,19 @@
+# Static hosting alone cannot run the Express/SQL services. Replace these
+# explicit unavailable responses with approved API/media proxies when deploying.
+# Never send this project's requests to the previous project's remote servers.
+[[redirects]]
+  from = "/api/*"
+  to = "/api-unavailable.json"
+  status = 404
+  force = true
+
+[[redirects]]
+  from = "/media/*"
+  to = "/api-unavailable.json"
+  status = 404
+  force = true
+
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200

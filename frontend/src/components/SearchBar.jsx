@@ -1,0 +1,3 @@
+﻿import React, { useState } from 'react';
+import Navbar from './Navbar';
+export default function SearchBar({onSearch}){const [term,setTerm]=useState('');return <><Navbar/><form className="wrap empire-page-search" onSubmit={e=>{e.preventDefault();onSearch?.(term);}}><label htmlFor="catalog-search">Find exactly what you need</label><div><input id="catalog-search" value={term} onChange={e=>setTerm(e.target.value)} placeholder="Product name, code or specification"/><button type="submit">Search products</button><button type="button" onClick={()=>{setTerm('');onSearch?.('');}}>Clear</button></div></form></>}

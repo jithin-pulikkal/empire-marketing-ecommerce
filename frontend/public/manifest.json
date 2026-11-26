@@ -1,0 +1,16 @@
+{
+  "short_name": "Empire",
+  "name": "Empire Marketing",
+  "icons": [
+    {
+      "src": "empire-logo.png",
+      "sizes": "631x541",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#087f88",
+  "background_color": "#ffffff"
+}

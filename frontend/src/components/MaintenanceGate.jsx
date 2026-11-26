@@ -1,0 +1,3 @@
+import React from 'react';import {useLocation} from 'react-router-dom';import MaintenancePage from './MaintenancePage';
+const adminPaths=new Set(['/admin-reports','/admin-products','/admin','/admin-dashboard','/admin-categories','/image','/catimage','/poster','/homeedit','/videolink','/crop','/image-library']);
+export default function MaintenanceGate({children}){const {pathname}=useLocation();const enabled=process.env.REACT_APP_MAINTENANCE_MODE==='true'||(process.env.NODE_ENV==='production'&&process.env.REACT_APP_MAINTENANCE_MODE!=='false');return enabled&&!pathname.startsWith('/admin-workspace/')&&!adminPaths.has(pathname.toLowerCase().replace(/\/$/,'')||'/')?<MaintenancePage/>:children;}

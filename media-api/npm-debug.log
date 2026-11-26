@@ -1,0 +1,59 @@
+0 info it worked if it ends with ok
+1 verbose cli [ 'C:\\Program Files (x86)\\nodejs\\\\node.exe',
+1 verbose cli   'C:\\Program Files (x86)\\nodejs\\node_modules\\npm\\bin\\npm-cli.js',
+1 verbose cli   'install',
+1 verbose cli   '-g',
+1 verbose cli   'npm' ]
+2 info using npm@1.1.37
+3 info using node@v0.6.20
+4 verbose node symlink C:\Program Files (x86)\nodejs\\node.exe
+5 verbose config file C:\Users\scoder\.npmrc
+6 verbose config file C:\Program Files (x86)\nodejs\etc\npmrc
+7 verbose config file C:\Program Files (x86)\nodejs\node_modules\npm\npmrc
+8 verbose read json C:\Users\scoder\AppData\Roaming\npm\package.json
+9 verbose read json C:\Users\scoder\AppData\Roaming\npm\package.json
+10 verbose cache add [ 'npm', null ]
+11 silly cache add name=undefined spec="npm" args=["npm",null]
+12 verbose parsed url { pathname: 'npm', path: 'npm', href: 'npm' }
+13 silly lockFile 660051d1-npm npm
+14 verbose lock npm C:\Users\scoder\AppData\Roaming\npm-cache\660051d1-npm.lock
+15 silly lockFile 660051d1-npm npm
+16 verbose addNamed [ 'npm', '' ]
+17 verbose addNamed [ null, '' ]
+18 silly lockFile 2f990b75-npm npm@
+19 verbose lock npm@ C:\Users\scoder\AppData\Roaming\npm-cache\2f990b75-npm.lock
+20 silly addNameRange { name: 'npm', range: '', hasData: false }
+21 verbose url raw npm
+22 verbose url resolving [ 'https://registry.npmjs.org/', './npm' ]
+23 verbose url resolved https://registry.npmjs.org/npm
+24 info retry registry request attempt 1 at 18:12:42
+25 http GET https://registry.npmjs.org/npm
+26 info retry will retry, error on last attempt: Error: 11600:error:1407742E:SSL routines:SSL23_GET_SERVER_HELLO:tlsv1 alert protocol version:openssl\ssl\s23_clnt.c:602:
+27 info retry registry request attempt 2 at 18:12:52
+28 http GET https://registry.npmjs.org/npm
+29 info retry will retry, error on last attempt: Error: 11600:error:1407742E:SSL routines:SSL23_GET_SERVER_HELLO:tlsv1 alert protocol version:openssl\ssl\s23_clnt.c:602:
+30 info retry registry request attempt 3 at 18:13:52
+31 http GET https://registry.npmjs.org/npm
+32 silly lockFile 2f990b75-npm npm@
+33 error Error: 11600:error:1407742E:SSL routines:SSL23_GET_SERVER_HELLO:tlsv1 alert protocol version:openssl\ssl\s23_clnt.c:602:
+33 error
+33 error     at CleartextStream._puller (tls.js:501:24)
+33 error     at CleartextStream._pull (tls.js:432:19)
+33 error     at SecurePair.cycle (tls.js:727:20)
+33 error     at EncryptedStream.write (tls.js:130:13)
+33 error     at Socket.ondata (stream.js:38:26)
+33 error     at Socket.emit (events.js:67:17)
+33 error     at TCP.onread (net.js:367:14)
+33 error  [Error: 11600:error:1407742E:SSL routines:SSL23_GET_SERVER_HELLO:tlsv1 alert protocol version:openssl\ssl\s23_clnt.c:602:
+33 error ]
+34 error You may report this log at:
+34 error     <http://github.com/isaacs/npm/issues>
+34 error or email it to:
+34 error     <npm-@googlegroups.com>
+35 error System Windows_NT 6.2.9200
+36 error command "C:\\Program Files (x86)\\nodejs\\\\node.exe" "C:\\Program Files (x86)\\nodejs\\node_modules\\npm\\bin\\npm-cli.js" "install" "-g" "npm"
+37 error cwd C:\inetpub\wwwroot\sheracc-erp-api
+38 error node -v v0.6.20
+39 error npm -v 1.1.37
+40 error message 11600:error:1407742E:SSL routines:SSL23_GET_SERVER_HELLO:tlsv1 alert protocol version:openssl\ssl\s23_clnt.c:602:
+41 verbose exit [ 1, true ]

@@ -1,0 +1,1 @@
+export async function adminFetch(url,options={}){const response=await window.fetch(url,{...options,credentials:'include'});if(response.status===401)window.dispatchEvent(new Event('admin-session-expired'));return response;}

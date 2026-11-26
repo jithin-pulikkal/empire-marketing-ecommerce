@@ -1,0 +1,76 @@
+{
+  "name": "empire-storefront",
+  "version": "0.1.0",
+  "private": true,
+  "dependencies": {
+    "@emotion/react": "^11.14.0",
+    "@emotion/styled": "^11.14.1",
+    "@mui/material": "^7.1.2",
+    "@react-pdf/renderer": "^4.3.0",
+    "@react-spring/web": "^9.7.3",
+    "@testing-library/jest-dom": "^5.17.0",
+    "@testing-library/react": "^13.4.0",
+    "@testing-library/user-event": "^13.5.0",
+    "axios": "^1.7.2",
+    "file-saver": "^2.0.5",
+    "framer-motion": "^11.3.6",
+    "html-pdf": "^3.0.1",
+    "html2canvas": "^1.4.1",
+    "html2pdf.js": "^0.10.2",
+    "js-cookie": "^3.0.5",
+    "jspdf": "^2.5.1",
+    "jspdf-autotable": "^5.0.2",
+    "lottie-react": "^2.4.0",
+    "lucide-react": "^0.543.0",
+    "nodemon": "^3.1.10",
+    "pdf-lib": "^1.17.1",
+    "pdfmake": "^0.2.10",
+    "react": "^18.3.1",
+    "react-datepicker": "^8.4.0",
+    "react-dom": "^18.3.1",
+    "react-easy-crop": "^5.4.2",
+    "react-icons": "^5.5.0",
+    "react-router-dom": "^6.30.1",
+    "react-scripts": "5.0.1",
+    "react-select": "^5.10.1",
+    "react-to-print": "^3.1.0",
+    "react-toastify": "^10.0.5",
+    "recharts": "^2.12.7",
+    "web-vitals": "^2.1.4",
+    "xlsx": "^0.18.5",
+    "http-proxy-middleware": "^2.0.9"
+  },
+  "scripts": {
+    "start": "react-scripts start",
+    "build": "react-scripts build",
+    "test": "react-scripts test",
+    "eject": "react-scripts eject",
+    "dev": "react-scripts start"
+  },
+  "eslintConfig": {
+    "extends": [
+      "react-app",
+      "react-app/jest"
+    ]
+  },
+  "browserslist": {
+    "production": [
+      ">0.2%",
+      "not dead",
+      "not op_mini all"
+    ],
+    "development": [
+      "last 1 chrome version",
+      "last 1 firefox version",
+      "last 1 safari version"
+    ]
+  },
+  "devDependencies": {
+    "@babel/plugin-proposal-private-property-in-object": "^7.21.11",
+    "ajv": "^7.2.4",
+    "autoprefixer": "^10.4.19",
+    "gh-pages": "^6.3.0",
+    "postcss": "^8.4.39",
+    "tailwindcss": "^3.4.4"
+  }
+}

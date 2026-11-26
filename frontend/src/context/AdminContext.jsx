@@ -1,0 +1,7 @@
+import {MEDIA_BASE_URL} from "../services/apiConfig";
+import React,{createContext,useContext,useEffect,useState} from 'react';
+const AdminContext=createContext(null),base=MEDIA_BASE_URL;
+export function AdminProvider({children}){const [authenticated,setAuthenticated]=useState(false),[loading,setLoading]=useState(true);useEffect(()=>{sessionStorage.removeItem('empire.admin.session');let active=true;fetch(base+'/admin/session',{credentials:'include'}).then(r=>{if(active)setAuthenticated(r.ok)}).catch(()=>{if(active)setAuthenticated(false)}).finally(()=>{if(active)setLoading(false)});const expire=()=>setAuthenticated(false);window.addEventListener('admin-session-expired',expire);return()=>{active=false;window.removeEventListener('admin-session-expired',expire)}},[]);
+const login=async(username,password)=>{const response=await fetch(base+'/admin/login',{method:'POST',credentials:'include',headers:{'Content-Type':'application/json'},body:JSON.stringify({username,password})});const data=await response.json();if(!response.ok)throw Error(data.message||'Unable to sign in.');setAuthenticated(true);return true};
+const logout=async()=>{const response=await fetch(base+'/admin/logout',{method:'POST',credentials:'include'});if(!response.ok)throw Error('Sign out failed. Please try again.');setAuthenticated(false)};
+return <AdminContext.Provider value={{authenticated,loading,login,logout}}>{children}</AdminContext.Provider>};export const useAdmin=()=>useContext(AdminContext);
